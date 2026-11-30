@@ -6,6 +6,7 @@ import { setCart } from './store/slices/cartSlice';
 import api from './utils/api';
 import Spinner from './assets/components/common/Spinner';
 import ErrorBoundary from './assets/components/common/ErrorBoundary';
+import MaintenanceBanner from './assets/components/layout/MaintenanceBanner';
 
 import PublicLayout from './assets/components/layout/PublicLayout';
 import DashboardLayout from './assets/components/layout/DashboardLayout';
@@ -185,6 +186,7 @@ export default function App() {
     <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <ScrollToTop />
       <AutoRefresh />
+      <MaintenanceBanner />
       <AuthInit>
         <ErrorBoundary>
         <Suspense fallback={<PageLoader />}>
