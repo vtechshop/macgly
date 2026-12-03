@@ -25,7 +25,7 @@ export default function TrackOrder() {
   useEffect(() => {
     setMeta({
       title: 'Track Your Order | Macgly',
-      description: 'Track your Macgly order in real time. Enter your order ID and registered phone number to see the latest delivery status.',
+      description: 'Track your Macgly order online. Enter your order ID and the phone number used at checkout to see its current status and the latest delivery updates.',
       canonical: `${SITE_URL}/track-order`,
       noindex: hasLookup,
     });

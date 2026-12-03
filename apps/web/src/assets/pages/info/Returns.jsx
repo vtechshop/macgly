@@ -7,7 +7,7 @@ export default function Returns() {
   useEffect(() => {
     setMeta({
       title:       'Returns & Refund Policy | Macgly',
-      description: 'Hassle-free returns at Macgly. Learn about our return window, eligibility criteria, the return process, and how refunds are processed.',
+      description: 'Read Macgly\'s return and refund policy: the return window, which items are eligible, how to request a return from your orders, and how refunds are paid.',
       canonical:   'https://www.macgly.com/info/returns',
     });
   }, []);

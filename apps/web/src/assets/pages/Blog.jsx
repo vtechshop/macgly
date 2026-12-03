@@ -26,7 +26,7 @@ export default function Blog() {
   useEffect(() => {
     setMeta({
       title: 'Blog — Tools, Tips & Industry News | Macgly',
-      description: 'Expert guides, tool reviews and industry news from Macgly. Learn about power tools, machines, spare parts and more.',
+      description: 'Expert guides, tool reviews and buying tips from Macgly. Learn how to choose, use and maintain power tools, machinery, farm equipment and spare parts.',
       canonical: 'https://www.macgly.com/blog',
       noindex: blogIsEmpty,
     });

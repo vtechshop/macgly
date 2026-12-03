@@ -25,7 +25,7 @@ export default function Contact() {
   useEffect(() => {
     setMeta({
       title: 'Contact Us | Macgly',
-      description: 'Get in touch with Macgly for support, vendor inquiries, or partnership opportunities. We\'re here to help.',
+      description: 'Contact Macgly for help with orders, delivery, returns, GST invoices or selling on Macgly. Send us a message and our support team will get back to you.',
       canonical: 'https://www.macgly.com/info/contact',
     });
   }, []);

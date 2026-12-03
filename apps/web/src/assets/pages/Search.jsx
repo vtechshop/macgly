@@ -173,7 +173,7 @@ export default function Search() {
     const title = search
       ? `"${search}" — Search Results | Macgly`
       : 'All Products — Tools & Machinery | Macgly';
-    setMeta({ title, description: 'Browse genuine tools, machines, spare parts and safety equipment on Macgly. Pan India delivery.' });
+    setMeta({ title, description: 'Browse genuine power tools, machinery, farm equipment, spare parts and safety gear on Macgly. Lower prices, GST invoice and free delivery across India.' });
   }, [search]);
 
   const { data, isLoading } = useFetch(

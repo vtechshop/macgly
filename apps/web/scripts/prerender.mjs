@@ -485,7 +485,7 @@ async function main() {
     {
       route: 'info/returns',
       title: 'Returns & Refund Policy | Macgly',
-      description: 'Hassle-free returns at Macgly. Learn about our return window, eligibility, and how to initiate a return or refund.',
+      description: 'Read Macgly\'s return and refund policy: the return window, which items are eligible, how to request a return from your orders, and how refunds are paid.',
     },
   ];
   for (const tp of TRUST_PAGES) {
@@ -512,15 +512,15 @@ async function main() {
   // client-side setMeta(); the body is SSR'd, or left as the shell on error.
   const HEAD_ONLY_PAGES = [
     ['products',          'All Products — Tools & Machinery | Macgly',
-      'Browse genuine power tools, machinery, spare parts and safety equipment on Macgly. GST invoice and fast delivery across India.'],
+      'Browse genuine power tools, machinery, farm equipment, spare parts and safety gear on Macgly. Lower prices, GST invoice and free delivery across India.'],
     ['categories',        'All Categories — Tools & Machinery | Macgly',
       'Browse all product categories at Macgly: agricultural tools, engineering kits, spare parts, electronics, general machinery and more. Pan India delivery.'],
     ['blog',              'Blog — Tools, Tips & Industry News | Macgly',
-      'Expert guides, tool reviews and industry news from Macgly. Learn about power tools, machines, spare parts and more.'],
+      'Expert guides, tool reviews and buying tips from Macgly. Learn how to choose, use and maintain power tools, machinery, farm equipment and spare parts.'],
     ['track-order',       'Track Your Order | Macgly',
-      'Track your Macgly order in real time. Enter your order ID and registered phone number to see the latest delivery status.'],
+      'Track your Macgly order online. Enter your order ID and the phone number used at checkout to see its current status and the latest delivery updates.'],
     ['warranty-check',    'Warranty Check — Verify Your Product Warranty | Macgly',
-      'Enter the serial number of your tool or machine to check its warranty status, coverage period and expiry date on Macgly.'],
+      'Check the warranty on a tool or machine bought from Macgly. Enter its serial number to see whether it is covered, the warranty period and expiry date.'],
     ['sell',              'Sell on Macgly — Become a Vendor',
       'Sell tools, machinery and spare parts to verified buyers across India. Free vendor registration, live sales dashboard and secure Razorpay settlements.'],
     ['affiliate',         'Affiliate Program — Earn Commission | Macgly',
@@ -528,15 +528,15 @@ async function main() {
     ['info/about',        'About Macgly — Tools & Machinery at Lower Prices',
       'Macgly sells power tools, machinery and spare parts from established brands at lower prices, with free delivery across India and a GST invoice on every order.'],
     ['info/contact',      'Contact Us | Macgly',
-      "Get in touch with Macgly for support, vendor inquiries, or partnership opportunities. We're here to help."],
+      "Contact Macgly for help with orders, delivery, returns, GST invoices or selling on Macgly. Send us a message and our support team will get back to you."],
     ['info/faq',          'Frequently Asked Questions | Macgly',
-      'Answers to common questions about ordering, payments, GST invoices, shipping, returns, warranties, and selling on Macgly.'],
+      'Answers to common questions about shopping on Macgly: payments, GST invoices, free delivery, order tracking, returns, warranties and selling as a vendor.'],
     ['info/buyer-guide',  "Buyer's Guide — How to Shop on Macgly",
       'A step-by-step guide to buying tools and machinery on Macgly — from finding the right product to tracking your delivery and making warranty claims.'],
     ['info/seller-guide', "Seller's Guide — Sell Tools & Machinery on Macgly",
       "How to register as a vendor, list products, fulfil orders, and grow your business on Macgly — India's marketplace for tools and machinery."],
     ['info/privacy',      'Privacy Policy | Macgly',
-      'How Macgly collects, uses, shares and protects your personal data, your rights over that data, and how to exercise them.'],
+      'How Macgly collects, uses, shares and protects your personal data when you shop or sell with us, your rights over that data, and how to exercise them.'],
     ['info/terms',        'Terms of Service | Macgly',
       'The terms governing use of the Macgly marketplace — accounts, orders, payments, shipping, returns, vendor obligations and liability.'],
   ];

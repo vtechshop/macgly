@@ -17,7 +17,7 @@ export default function WarrantyCheck() {
   useEffect(() => {
     setMeta({
       title: 'Warranty Check — Verify Your Product Warranty | Macgly',
-      description: 'Enter the serial number of your tool or machine to check its warranty status, coverage period and expiry date on Macgly.',
+      description: 'Check the warranty on a tool or machine bought from Macgly. Enter its serial number to see whether it is covered, the warranty period and expiry date.',
       canonical: `${SITE_URL}/warranty-check`,
     });
   }, []);

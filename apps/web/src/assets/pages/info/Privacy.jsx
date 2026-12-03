@@ -6,7 +6,7 @@ export default function Privacy() {
   useEffect(() => {
     setMeta({
       title: 'Privacy Policy | Macgly',
-      description: 'How Macgly collects, uses, shares and protects your personal data, your rights over that data, and how to exercise them.',
+      description: 'How Macgly collects, uses, shares and protects your personal data when you shop or sell with us, your rights over that data, and how to exercise them.',
       canonical: `${SITE_URL}/info/privacy`,
     });
   }, []);

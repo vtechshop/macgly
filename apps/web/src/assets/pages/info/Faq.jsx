@@ -129,7 +129,7 @@ export default function Faq() {
   useEffect(() => {
     setMeta({
       title: 'Frequently Asked Questions | Macgly',
-      description: 'Answers to common questions about ordering, payments, GST invoices, shipping, returns, warranties, and selling on Macgly.',
+      description: 'Answers to common questions about shopping on Macgly: payments, GST invoices, free delivery, order tracking, returns, warranties and selling as a vendor.',
       canonical: 'https://www.macgly.com/info/faq',
     });
     // Every Q&A on the page, so the schema and the visible content match —
