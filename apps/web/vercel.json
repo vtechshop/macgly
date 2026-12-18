@@ -8,11 +8,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://macgly.onrender.com/api/:path*"
+      "destination": "https://macgly-7j65.onrender.com/api/:path*"
     },
     {
       "source": "/sitemap.xml",
-      "destination": "https://macgly.onrender.com/sitemap.xml"
+      "destination": "https://macgly-7j65.onrender.com/sitemap.xml"
     },
     {
       "source": "/((?!.*\\.[a-zA-Z0-9]{2,5}$).*)",

@@ -1,7 +1,7 @@
 import https from 'https';
 
 const BASE = 'https://macgly.com';
-const API  = 'https://macgly.onrender.com';
+const API  = 'https://macgly-7j65.onrender.com';
 
 const STATIC = [
   ['/', '1.0', 'daily'],

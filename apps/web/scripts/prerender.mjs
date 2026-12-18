@@ -38,7 +38,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST       = path.resolve(__dirname, '../dist');
 const SITE_URL   = 'https://www.macgly.com';
 const DEFAULT_OG = `${SITE_URL}/og-image.png`;
-const API        = (process.env.PRERENDER_API_URL || 'https://macgly.onrender.com').replace(/\/$/, '');
+const API        = (process.env.PRERENDER_API_URL || 'https://macgly-7j65.onrender.com').replace(/\/$/, '');
 const TIMEOUT_MS = Number(process.env.PRERENDER_TIMEOUT_MS || 20_000);
 
 // ── tiny helpers ─────────────────────────────────────────────────────────────
